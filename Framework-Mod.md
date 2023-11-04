@@ -1,5 +1,7 @@
 The Tricks and Treats framework mod consists of three different components for authors to add to: **costumes**, **treats**, and **NPCs**. All three of these can be accessed by using [Content Patcher's](https://www.nexusmods.com/stardewvalley/mods/1915) [EditData](https://github.com/Pathoschild/StardewMods/blob/develop/ContentPatcher/docs/author-guide/action-editdata.md) action.
 
+***
+
 ### Costume Data
 Costume sets must have at least two out of three of the following items: hat, shirt, and pants. A single costume clothing item can consist of vanilla [clothing items](https://stardewvalleywiki.com/Tailoring) or clothing items added by [JSON Assets](https://github.com/spacechase0/StardewValleyMods/blob/develop/JsonAssets/docs/author-guide.md).
 
@@ -29,7 +31,7 @@ The following is an example of a costume set added via Content Patcher, [adapted
 * `Bottom`: An optional field declaring the in-game name of the bottom item in this costume set. [This item](https://github.com/cl4r3/Halloween-Mod-Jam-2023/blob/5df1cf7d8a8d14ee7826aa9d95ad5765e2f2724a/%5BTaT%5D%20Pelican%20Town/%5BJA%5D%20TaT%20Pelican%20Town/Pants/Goblin's%20Pants/pants.json#L2) was also added via JSON Assets.
 * Again, while `"Hat"`, `"Top"`, and `"Bottom"` are technically optional fields, a costume set entry requires at least two out of the three.
 
-
+***
 
 ### Treat Data
 A treat entry assigns Spirit's Eve treat properties to an existing edible item. This treat item can be either a vanilla [edible item](https://stardewvalleywiki.com/Cooking) or an edible item added by [JSON Assets].(https://github.com/spacechase0/StardewValleyMods/blob/develop/JsonAssets/docs/author-guide.md).
@@ -63,8 +65,7 @@ The following are two examples of treat items added via Content Patcher, [adapte
 * `Universal`: An optional field that sets whether this item is a universal `"love"`, `"neutral"`, or `"hate"` for all villagers. This field will override the `Flavors` field, so it is recommended to use either `Flavors` or `Universal`, but not both. NPCs' treat tastes can specify items by names as well, but that takes place in NPC Data.
 * (See a full explanation of how treat tastes work here.)
 
-
-
+***
 
 ### NPC Data
 A single entry for this component contains information about how an individual NPC will behave during trick-or-treating.
