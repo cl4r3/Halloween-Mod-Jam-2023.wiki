@@ -1,9 +1,8 @@
-A single entry for this component contains information about how an individual NPC will behave during trick-or-treating.
+NPC Data can be added to the game by making a Content Patcher edit with the Target `"Mods/TricksAndTreats.NPCs"`. A single entry for this component contains information about how an individual NPC will behave during trick-or-treating.
 
 (Important: Multiple entries for the same NPC will cause the mod to crash, so there can only be one entry for each NPC, across all content packs.)
 
 ## Fields
-* `Target`: Must be `"Mods/TricksAndTreats.NPCs"` exactly.
 * `(NPC Name)`: A required field stating the in-game name of the NPC you're adding info for.
 * `Roles`: A required field that contains a list of different roles the NPC can take on during trick-or-treating.
   * A `candygiver` villager will hand out candy to the player if the player is wearing a full costume set.
