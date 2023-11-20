@@ -1,4 +1,4 @@
-NPC Data can be added to the game by making a Content Patcher edit with the Target `Mods/TricksAndTreats.NPCs`. A single entry for this component contains information about how an individual NPC will behave during trick-or-treating.
+NPC Data can be added to the game by making a Content Patcher EditData action with the Target `Mods/TricksAndTreats.NPCs`. A single entry for this component contains information about how an individual NPC will behave during trick-or-treating.
 
 (Important: Multiple entries for the same NPC will cause the mod to crash, so there can only be one entry for each NPC, across all content packs.)
 
