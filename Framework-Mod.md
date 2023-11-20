@@ -127,7 +127,7 @@ The following is an example of NPC data added via Content Patcher, [adapted](htt
 
 ***
 
-#### Custom Mazes
+### Custom Mazes
 When a trickster NPC plays the "maze" trick, the trick will use the default maze which is provided by the framework mod. However, mod authors can also provide unique mazes for each NPC, such as the example content pack does for Krobus and Dwarf.
 **To add a custom maze:**
 1. [Create your maze in a custom map.](https://stardewvalleywiki.com/Modding:Maps#Custom_map)
