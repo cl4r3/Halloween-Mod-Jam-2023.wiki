@@ -23,6 +23,7 @@ NPC Data can be added to the game by making a Content Patcher EditData action wi
 
 ### Custom Mazes
 When a trickster NPC plays the `maze` trick, the trick will use the default maze which is provided by the framework mod. However, mod authors can also provide unique mazes for each NPC, such as the example content pack does for Krobus and Dwarf.
+
 **To add a custom maze:**
 1. [Create your maze in a custom map.](https://stardewvalleywiki.com/Modding:Maps#Custom_map)
 2. Add the map property `MazeStart` to define the tile where the player should spawn when warped to the maze. The value should be `<tile X>` `<tile Y>` `<facing direction>`, such as in [this example](https://github.com/cl4r3/Halloween-Mod-Jam-2023/blob/a889debe97810f7962cd40de72b961d3be70549a/%5BTaT%5D%20Pelican%20Town/%5BCP%5D%20TaT%20Pelican%20Town/Assets/DwarfMaze.tmx#L6).
