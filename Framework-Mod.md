@@ -109,18 +109,18 @@ The following is an example of NPC data added via Content Patcher, [adapted](htt
 * `Target`: Must be `"Mods/TricksAndTreats.NPCs"` exactly.
 * `(NPC Name)`: A required field stating the in-game name of the NPC you're adding info for.
 * `Roles`: A required field that contains a list of different roles the NPC can take on during trick-or-treating.
-** A `candygiver` villager will hand out candy to the player if the player is wearing a full costume set.
-** A `candytaker` villager can receive Spirit's Eve treats from the player on Spirit's Eve.
-** A `trickster` villager will play a Spirit's Eve trick on the player if given a hated treat.
-** An `observer` villager will not take part in trick-or-treating at all, but can still have special dialogue keys for the event. 
+ * A `candygiver` villager will hand out candy to the player if the player is wearing a full costume set.
+ * A `candytaker` villager can receive Spirit's Eve treats from the player on Spirit's Eve.
+ * A `trickster` villager will play a Spirit's Eve trick on the player if given a hated treat.
+ * An `observer` villager will not take part in trick-or-treating at all, but can still have special dialogue keys for the event. 
 * `LovedTreats`: A required field with a list of Spirit's Eve treats that the NPC loves. The list can contain either vanilla or custom treat items, but they must be listed using the in-game names. The list can also contain flavors, meaning an NPC will love all items with that flavor. Any items in the list that are not found in TreatData as a treat's display name will be discard from the NPC's treat tastes.
 * `NeutralTreats`: A required field with a list of Spirit's Eve treats that the NPC is neutral towards.
 * `HatedTreats`: A required field with a list of Spirit's Eve treats that the NPC hates.
 * `TreatsToGive`: A required field for `"candytaker"` NPCs only. Only the in-game names of treat items are valid entries for this list. Any other entry, including flavor names, will be discarded. If multiple items are listed, the NPC will give a random treat from among the list. If this field is empty, the NPC will give a Maple Bar by default, or Candy Corn if the Pelican Town example pack is installed.
 * `PreferredTricks`: A required field for `"trickster"` NPCs only. This should be a list comprised of options below. If more than one option is in the list, the trickster will play a random trick from the options listed.
-** `steal`: The NPC will steal a random non-important item from the player and replace it with an Egg (or a Rotten Egg if the example pack is installed). The player can get their items back from the treasure chest at the end of the Spirit's Eve maze at night.
-** `paint`: The NPC will cover the player in "paint", changing their skin color to a brightly-colored option for the rest of the day. (The "paint" will wash off the next day and the player's skin tone will return to its original color.)
-** `maze`: The NPC will warp the player into the middle of a maze. Once the player finds the exit, they will be returned to their previous position where they were warped from. To add a custom maze for an NPC, see this page.
-** `mystery`: The NPC will wrap all the Spirit's Eve treats currently in the player's inventory in identical packaging, making it harder to know which treat they're giving to other NPCs.
-** `nickname`: The NPC will give the player a silly nickname that all other NPCs will use as well for the rest of that day. The player's original name will be restored the next day.
-** `all`: The NPC will choose randomly from all valid tricks. This is also the default behavior if no tricks are listed.
+ * `steal`: The NPC will steal a random non-important item from the player and replace it with an Egg (or a Rotten Egg if the example pack is installed). The player can get their items back from the treasure chest at the end of the Spirit's Eve maze at night.
+ * `paint`: The NPC will cover the player in "paint", changing their skin color to a brightly-colored option for the rest of the day. (The "paint" will wash off the next day and the player's skin tone will return to its original color.)
+ * `maze`: The NPC will warp the player into the middle of a maze. Once the player finds the exit, they will be returned to their previous position where they were warped from. To add a custom maze for an NPC, see this page.
+ * `mystery`: The NPC will wrap all the Spirit's Eve treats currently in the player's inventory in identical packaging, making it harder to know which treat they're giving to other NPCs.
+ * `nickname`: The NPC will give the player a silly nickname that all other NPCs will use as well for the rest of that day. The player's original name will be restored the next day.
+ * `all`: The NPC will choose randomly from all valid tricks. This is also the default behavior if no tricks are listed.
