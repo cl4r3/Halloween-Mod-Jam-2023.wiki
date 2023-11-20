@@ -120,7 +120,17 @@ The following is an example of NPC data added via Content Patcher, [adapted](htt
 * `PreferredTricks`: A required field for `"trickster"` NPCs only. This should be a list comprised of options below. If more than one option is in the list, the trickster will play a random trick from the options listed.
   * `steal`: The NPC will steal a random non-important item from the player and replace it with an Egg (or a Rotten Egg if the example pack is installed). The player can get their items back from the treasure chest at the end of the Spirit's Eve maze at night.
   * `paint`: The NPC will cover the player in "paint", changing their skin color to a brightly-colored option for the rest of the day. (The "paint" will wash off the next day and the player's skin tone will return to its original color.)
-  * `maze`: The NPC will warp the player into the middle of a maze. Once the player finds the exit, they will be returned to their previous position where they were warped from. To add a custom maze for an NPC, see this page.
+  * `maze`: The NPC will warp the player into the middle of a maze. Once the player finds the exit, they will be returned to their previous position where they were warped from. To add a custom maze for an NPC, see the section below.
   * `mystery`: The NPC will wrap all the Spirit's Eve treats currently in the player's inventory in identical packaging, making it harder to know which treat they're giving to other NPCs.
   * `nickname`: The NPC will give the player a silly nickname that all other NPCs will use as well for the rest of that day. The player's original name will be restored the next day.
   * `all`: The NPC will choose randomly from all valid tricks. This is also the default behavior if no tricks are listed.
+
+***
+
+#### Custom Mazes
+When a trickster NPC plays the "maze" trick, the trick will use the default maze which is provided by the framework mod. However, mod authors can also provide unique mazes for each NPC, such as the example content pack does for Krobus and Dwarf.
+**To add a custom maze:**
+1. [Create your maze in a custom map.](https://stardewvalleywiki.com/Modding:Maps#Custom_map)
+2. Add the map property `MazeStart` to define the tile where the player should spawn when warped to the maze. The value should be `<tile X>` `<tile Y>` `<facing direction>`, such as in [this example](https://github.com/cl4r3/Halloween-Mod-Jam-2023/blob/a889debe97810f7962cd40de72b961d3be70549a/%5BTaT%5D%20Pelican%20Town/%5BCP%5D%20TaT%20Pelican%20Town/Assets/DwarfMaze.tmx#L6).
+3. Add the map property MazeEnd to define the tile the player must reach to leave the maze. The value should be `<tile X>` `<tile Y>`, such as in [this example](https://github.com/cl4r3/Halloween-Mod-Jam-2023/blob/a889debe97810f7962cd40de72b961d3be70549a/%5BTaT%5D%20Pelican%20Town/%5BCP%5D%20TaT%20Pelican%20Town/Assets/DwarfMaze.tmx#L5).
+4. Add the map to the game with the name `Custom_TaT_Maze-{NPC name}`, such as `Custom_TaT_Maze-Krobus`.
