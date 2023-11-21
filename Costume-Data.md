@@ -12,10 +12,9 @@ The following is a template for NPC data added via Content Patcher. For an examp
       "Target": "Mods/TricksAndTreats.Costumes",
       "Entries": {
          "(Costume set name)": {
-          // Need at least two of the following
-          "Hat": "(hat name)", // In-game name, NOT display name
-          "Top": "(top name)", // In-game name, NOT display name
-          "Bottom": "(pants name)", // In-game name, NOT display name
+          "Hat": "(hat name)",
+          "Top": "(top name)",
+          "Bottom": "(pants name)",
       },
    }
 ]
