@@ -1,5 +1,13 @@
 This section of the wiki is for the example content pack that was made available with the mod, TaT Pelican Town.
 
+(Please note that the wiki is still a work in progress! I'm doing my best to get the most important information out first.)
+
+### Treats
+* Treat Information
+* Villager Treat Tastes
+
+### Costumes
+
 ### Overview
 On Fall 18, Emily will send you a letter inviting you to come to her home so she can explain the local traditions for the upcoming holiday, Spirit's Eve. When you stop by her house, she will explain that on Fall 27, before the nighttime festival starts, villagers will be trick-or-treating in town. Some villagers will stand outside their houses giving out candy to costumed trick-or-treaters, while others go around trick-or-treating themselves, starting at around 11 AM. You can get a costume and stock up on candy to join in on the fun!
 
@@ -17,9 +25,3 @@ Some villagers take the "trick" part of trick-or-treat to heart, and if you give
 Note: All of these pranks can be individually disabled in the mod's config settings.
 
 And those are just the small tricks -- If you don't give out enough candy, or make too many people mad with the treats you give them, the angered townsfolk will band together to pull off a massive Spirit's Eve trick on your entire house! Your misfortune will certainly be the talk of the town the next day.
-
-### Treats
-* Treat Information
-* Villager Treat Tastes
-
-### Costumes
