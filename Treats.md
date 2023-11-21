@@ -18,7 +18,7 @@
 | Licorice Swirl | Healthy, Sweet | Elliott, Sebastian, Emily, Haley, Leah, Maru, Penny, Caroline, Evelyn, George, Lewis, Linus, Krobus, Marnie, Sandy, Wizard | Harvey, Abigail, Jas, Vincent, Clint, Demetrius, Dwarf, Gus, Jodi, Pam, Willy |   |   |   |
 | Luxurious Truffle | Gourmet, Salty, Sweet | Alex, Abigail, Maru, Penny, Demetrius, Gus, Jodi, Kent, Lewis, Linus, Robin, Sandy | Elliott, Harvey, Sam, Sebastian, Shane, Emily, Haley, Leah, Jas, Vincent, Dwarf, Evelyn, George, Krobus, Marnie, Pam, Willy, Wizard |   |   |   |
 | Peanut Butter Eyecup | Salty, Sweet | Alex, Sebastian, Abigail, Maru, Penny, Vincent, Demetrius, Jodi, Kent, Lewis, Pam, Robin, Willy, Sandy | Elliott, Harvey, Emily, Haley, Leah, Jas, Dwarf, Evelyn, George, Krobus, Marnie, Wizard |   |   |   |
-| Moe's Raisins | Universal Hate | Harvey, Leah | *All others* |   |   |   |
+| Moe's Raisins | Universal Hate | Harvey, Leah, Linus | *All others* |   |   |   |
 | Twisty Taffy | Candy | Sam, Abigail, Jas, Vincent, Lewis, Wizard | Alex, Elliott, Caroline, Gus, Jodi, Kent, Lewis, Robin, Sandy, Willy |   |   |   |
 | Witch's Cauldron | Sour, Sweet | Abigail, Emily, Haley, Maru, Vincent, Caroline, Demetrius, Evelyn, Lewis, Marnie, Sandy | Harvey, Penny, Jas, Dwarf, George, Jodi, Krobus, Wizard |   |   |   |
 | Wizad's Ablaze Orbs | Candy, Hot | Sam, Sebastian, Abigail, Vincent, Dwarf, Pierre, Wizard | Alex, Elliott, Shane, Maru, Jas, Caroline, Dwarf, Evelyn, Gus, Jodi, Kent, Lewis, Robin, Sandy, Willy |   |   |   |
