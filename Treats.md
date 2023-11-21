@@ -6,7 +6,7 @@
 | Braincell Gum | Candy, Sweet | Sam, Abigail, Haley, Maru, Penny, Jas, Vincent, Demetrius, Dwarf, Evelyn, Marnie, Wizard | Alex, Elliott, Harvey, Caroline, George, Jodi, Kent, Krobus, Lewis, Robin, Sandy, Willy |   |   |   |
 | Candied Apple | Healthy, Sweet | Elliott, Sebastian, Emily, Haley, Leah, Maru, Penny, Caroline, Evelyn, Lewis, Linus, Marnie, Sandy | Harvey, Abigail, Jas, Vincent, Clint, Demetrius, Dwarf, George, Gus, Jodi, Krobus, Pam, Willy, Wizard |   |   |   |
 | Candied Bacon Stick | Fatty, Salty | Alex, Sebastian, Shane, Maru, Clint, George, Jodi, Kent, Pam, Robin, Willy | Elliott, Harvey, Emily, Haley, Leah, Jas, Caroline, Dwarf, Evelyn, Marnie, Wizard |   |   |   |
-| Candy Corn | Candy |  |  |  |   |   |
+| Candy Corn | Candy | Sam, Abigail, Jas, Vincent, Dwarf, Wizard | Alex, Elliott, Sebastian, Caroline, Gus, Jodi, Kent, Lewis, Robin, Sandy, Willy |  |   |   |
 | Cottonweb Candy | Candy, Sweet | Sam, Abigail, Haley, Maru, Penny, Jas, Vincent, Demetrius, Dwarf, Evelyn, Marnie, Wizard | Alex, Elliott, Harvey, Caroline, George, Gus, Jodi, Kent, Krobus, Lewis, Robin, Sandy, Willy |   |   |   |
 | Dino Cookie | Hot | Alex, Sebastian, Jodi, Pierre | Maru, Dwarf, Evelyn, Wizard |   |   |   |
 | Eye Candy | Candy, Sour | Sam, Abigail, Jas, Vincent, Dwarf, Wizard | Alex, Elliott, Penny, Caroline, Gus, Jodi, Kent, Lewis, Robin, Sandy, Willy |   |   |   |
@@ -14,8 +14,8 @@
 | Gingerbread Tombstone | Hot, Sweet | Alex, Elliott, Sebastian, Abigail, Haley, Penny, Jas, Vincent, Demetrius, Jodi, Lewis, Marnie, Pierre, Sandy | Harvey, Maru, Dwarf, Evelyn, George, Krobus, Wizard |   |   |   |
 | JojaCane | Candy, Joja, Sweet | Sam, Shane, Abigail, Haley, Maru, Penny, Jas, Vincent, Demetrius, Dwarf, Evelyn, Marnie, Pam, Wizard | Alex, Elliott, Harvey, Caroline, George, Gus, Jodi, Kent, Krobus, Lewis, Linus, Pierre, Robin, Sandy, Willy |   |   |   |
 | JojaGummies | Candy, Joja, Sour | Sam, Shane, Abigail, Jas, Vincent, Dwarf, Pam, Wizard | Alex, Elliott, Penny, Caroline, Gus, Jodi, Kent, Lewis, Linus, Pierre, Robin, Sandy, Willy |   |   |   |
-| K.D. Vanilla Wafer | Gourmet, Sweet |   |   |   |   |   |
-| Licorice Swirl | Healthy, Sweet |  |  |   |   |   |
+| K.D. Vanilla Wafer | Gourmet, Sweet | Elliott, Abigail, Emily, Haley, Leah, Maru, Penny, Demetrius, Evelyn, Gus, Lewis, Linus, Marnie, Sandy | Harvey, Sam, Sebastian, Shane, Jas, Vincent, Dwarf, George, Krobus, Pam, Willy, Wizard |  |   |   |
+| Licorice Swirl | Healthy, Sweet | Elliott, Sebastian, Emily, Haley, Leah, Maru, Penny, Caroline, Evelyn, George, Lewis, Linus, Krobus, Marnie, Sandy, Wizard | Harvey, Abigail, Jas, Vincent, Clint, Demetrius, Dwarf, Gus, Jodi, Pam, Willy |   |   |   |
 | Luxurious Truffle | Gourmet, Salty, Sweet |  |  |   |   |   |
 | Peanut Butter Eyecup | Salty, Sweet | Alex, Sebastian, Abigail, Maru, Penny, Vincent, Demetrius, Jodi, Kent, Lewis, Pam, Robin, Willy, Sandy | Elliott, Harvey, Emily, Haley, Leah, Jas, Dwarf, Evelyn, George, Krobus, Marnie, Wizard |   |   |   |
 | Moe's Raisins | Universal Hate | Harvey, Leah | *All others* |   |   |   |
