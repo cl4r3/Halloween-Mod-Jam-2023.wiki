@@ -1,6 +1,6 @@
 This section of the wiki is for the example content pack that was made available with the mod, TaT Pelican Town.
 
-## Overview
+### Overview
 On Fall 18, Emily will send you a letter inviting you to come to her home so she can explain the local traditions for the upcoming holiday, Spirit's Eve. When you stop by her house, she will explain that on Fall 27, before the nighttime festival starts, villagers will be trick-or-treating in town. Some villagers will stand outside their houses giving out candy to costumed trick-or-treaters, while others go around trick-or-treating themselves, starting at around 11 AM. You can get a costume and stock up on candy to join in on the fun!
 
 Costumes can be bought from the magazine on Emily's coffee table, while treats can be bought from both Pierre's and JojaMart from Fall 18 till Fall 26. Treats come in a variety of flavors, and not every villager likes the same candy, so be sure to have a variety of treats on hand! (These treat taste preferences are based loosely on Movie Concession flavors and tastes, but you can see an in-depth guide here.)
