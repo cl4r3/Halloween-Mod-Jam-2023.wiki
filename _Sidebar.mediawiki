@@ -4,3 +4,4 @@
 ** [[Costume Data]]
 ** [[Treat Data]]
 ** [[NPC Data]]
+** [[New Dialogue]]
