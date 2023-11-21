@@ -18,8 +18,8 @@ Note: All of these pranks can be individually disabled in the mod's config setti
 
 And those are just the small tricks -- If you don't give out enough candy, or make too many people mad with the treats you give them, the angered townsfolk will band together to pull off a massive Spirit's Eve trick on your entire house! Your misfortune will certainly be the talk of the town the next day.
 
-## Treats
+### Treats
 * Treat Information
 * Villager Treat Tastes
 
-## Costumes
+### Costumes
