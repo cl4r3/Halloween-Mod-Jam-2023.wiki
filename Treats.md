@@ -5,7 +5,7 @@
 | Batsdrop | Universal Love | *All NPCs* | N/A |   |   |   |
 | Braincell Gum | Candy, Sweet | Sam, Abigail, Haley, Maru, Penny, Jas, Vincent, Demetrius, Dwarf, Evelyn, Marnie, Wizard | Alex, Elliott, Harvey, Caroline, George, Jodi, Kent, Krobus, Lewis, Robin, Sandy, Willy |   |   |   |
 | Candied Apple | Healthy, Sweet | Elliott, Sebastian, Emily, Haley, Leah, Maru, Penny, Caroline, Evelyn, Lewis, Linus, Marnie, Sandy | Harvey, Abigail, Jas, Vincent, Clint, Demetrius, Dwarf, George, Gus, Jodi, Krobus, Pam, Willy, Wizard |   |   |   |
-| Candied Bacon Stick | Fatty, Salty|  |  |   |   |   |
+| Candied Bacon Stick | Fatty, Salty | Alex, Sebastian, Shane, Maru, Clint, George, Jodi, Kent, Pam, Robin, Willy | Elliott, Harvey, Emily, Haley, Leah, Jas, Caroline, Dwarf, Evelyn, Marnie, Wizard |   |   |   |
 | Candy Corn | Candy |  |  |  |   |   |
 | Cottonweb Candy | Candy, Sweet | Sam, Abigail, Haley, Maru, Penny, Jas, Vincent, Demetrius, Dwarf, Evelyn, Marnie, Wizard | Alex, Elliott, Harvey, Caroline, George, Gus, Jodi, Kent, Krobus, Lewis, Robin, Sandy, Willy |   |   |   |
 | Dino Cookie | Hot | Alex, Sebastian, Jodi, Pierre | Maru, Dwarf, Evelyn, Wizard |   |   |   |
