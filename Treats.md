@@ -2,7 +2,7 @@
 ## Custom Treats
 | Name | Flavors | Loved by | Hated by | Sold at | Buy price | Sell price |
 |---|---|---|---|---|---|---|
-| Batsdrop | Universal Love | [all] | [none] |   |   |   |
+| Batsdrop | Universal Love | *All NPCs* | N/A |   |   |   |
 | Braincell Gum | Candy, Sweet | Sam, Abigail, Haley, Maru, Penny, Jas, Vincent, Demetrius, Dwarf, Evelyn, Marnie, Wizard, | Alex, Elliott, Harvey, Caroline, George, Jodi, Kent, Krobus, Lewis, Robin, Sandy, Willy, |   |   |   |
 | Candied Apple | Candy, Healthy, Sweet | Sam, Sebastian, Emily, Haley, Leah, Maru, Penny, Dwarf, Evelyn, Linus, Marnie, Wizard, | Alex, Elliott, Harvey, Sam, Abigail, Jas, Vincent, Caroline, Clint, Demetrius, George, Gus, Jodi, Kent, Krobus, Lewis, Pam, Robin, Sandy, Willy, |   |   |   |
 | Candied Bacon Stick | Fatty, Sweet | Shane, Abigail, Maru, Penny, Jas, Vincent, Clint, Demetrius, Evelyn, Lewis, Marnie, Pam, Robin, Willy, Sandy, | Elliott, Harvey, Emily, Haley, Leah, Caroline, Dwarf, George, Krobus, Wizard, |   |   |   |
@@ -18,7 +18,7 @@
 | Licorice Swirl | Healthy, Salty, Sour, Sweet | Alex, Sebastian, Maru, George, Krobus, Lewis, Linus, Robin, Sandy, Wizard, | Elliott, Harvey, Sam, Abigail, Emily, Haley, Leah, Penny, Jas, Vincent, Clint, Demetrius, Dwarf, Evelyn, Gus, Jodi, Marnie, Pam, Willy, |   |   |   |
 | Luxurious Truffle | Gourmet, Healthy, Salty, Sweet | Alex, Maru, Penny, Lewis, Linus, Robin, Sandy, | Elliott, Harvey, Sam, Sebastian, Shane, Abigail, Emily, Haley, Leah, Jas, Vincent, Clint, Demetrius, Dwarf, Evelyn, George, Gus, Jodi, Krobus, Marnie, Pam, Willy, Wizard, |   |   |   |
 | Peanut Butter Eyecup | Salty, Sweet | Alex, Sebastian, Abigail, Maru, Penny, Vincent, Demetrius, Jodi, Kent, Lewis, Pam, Robin, Willy, Sandy, | Elliott, Harvey, Emily, Haley, Leah, Jas, Dwarf, Evelyn, George, Krobus, Marnie, Wizard, |   |   |   |
-| Moe's Raisins | Universal Hate | Harvey, Leah | [all others] |   |   |   |
+| Moe's Raisins | Universal Hate | Harvey, Leah | *All others* |   |   |   |
 | Twisty Taffy | Candy | Sam, Abigail, Jas, Vincent, Dwarf, Wizard, | Alex, Elliott, Caroline, Gus, Jodi, Kent, Lewis, Robin, Sandy, Willy, |   |   |   |
 | Witch's Cauldron | Sour | Abigail, | Penny, Dwarf, Wizard, |   |   |   |
 | Wizad's Ablaze Orbs | Candy, Hot | Sam, Sebastian, Abigail, Jas, Vincent, Dwarf, Pierre, Wizard, | Alex, Elliott, Shane, Maru, Caroline, Dwarf, Evelyn, Gus, Jodi, Kent, Lewis, Robin, Sandy, Willy, |   |   |   |
