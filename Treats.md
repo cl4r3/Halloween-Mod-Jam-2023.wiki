@@ -21,6 +21,6 @@
 | Moe's Raisins | Universal Hate | Harvey, Leah | *All others* |   |   |   |
 | Twisty Taffy | Candy | Sam, Abigail, Jas, Vincent, Lewis, Wizard | Alex, Elliott, Caroline, Gus, Jodi, Kent, Lewis, Robin, Sandy, Willy |   |   |   |
 | Witch's Cauldron | Sour, Sweet | Abigail, Emily, Haley, Maru, Vincent, Caroline, Demetrius, Evelyn, Lewis, Marnie, Sandy | Harvey, Penny, Jas, Dwarf, George, Jodi, Krobus, Wizard |   |   |   |
-| Wizad's Ablaze Orbs | Candy, Hot | Sam, Sebastian, Abigail, Jas, Vincent, Dwarf, Pierre, Wizard | Alex, Elliott, Shane, Maru, Caroline, Dwarf, Evelyn, Gus, Jodi, Kent, Lewis, Robin, Sandy, Willy |   |   |   |
+| Wizad's Ablaze Orbs | Candy, Hot | Sam, Sebastian, Abigail, Vincent, Dwarf, Pierre, Wizard | Alex, Elliott, Shane, Maru, Jas, Caroline, Dwarf, Evelyn, Gus, Jodi, Kent, Lewis, Robin, Sandy, Willy |   |   |   |
 ## Base Game Treats
 
