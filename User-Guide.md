@@ -13,6 +13,13 @@ Some villagers take the "trick" part of trick-or-treat to heart, and if you give
 * Maze Puzzle: The NPC will warp you into the middle of a maze. Once you find the exit, you will be returned to your previous location.
 * Mystery Treats: The NPC will wrap all the Spirit's Eve treats currently in your inventory in identical packaging, making it harder to know which treat you're giving to other NPCs.
 * Silly Name: The NPC will give you a silly nickname that all other NPCs will use as well for the rest of that day.
+
 Note: All of these pranks can be individually disabled in the mod's config settings.
 
 And those are just the small tricks -- If you don't give out enough candy, or make too many people mad with the treats you give them, the angered townsfolk will band together to pull off a massive Spirit's Eve trick on your entire house! Your misfortune will certainly be the talk of the town the next day.
+
+## Treats
+* Treat Information
+* Villager Treat Tastes
+
+## Costumes
