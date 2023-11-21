@@ -2,7 +2,8 @@ A treat entry assigns Spirit's Eve treat properties to an existing edible item. 
 
 (Note: Items created via Content Patcher *should* work okay in theory, but JSON Assets is recommended.)
 
-The following are two examples of treat items added via Content Patcher, [adapted](https://github.com/cl4r3/Halloween-Mod-Jam-2023/blob/main/%5BTaT%5D%20Pelican%20Town/%5BCP%5D%20TaT%20Pelican%20Town/Data/TreatData.json) from the example mod.
+## Template
+The following is a template for NPC data added via Content Patcher. For an example, see the [example mod](https://github.com/cl4r3/Halloween-Mod-Jam-2023/blob/main/%5BTaT%5D%20Pelican%20Town/%5BCP%5D%20TaT%20Pelican%20Town/Data/TreatData.json).
 ```
 "Changes": [
   {
