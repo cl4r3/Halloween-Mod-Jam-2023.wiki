@@ -2,6 +2,27 @@ NPC Data can be added to the game by making a Content Patcher EditData action wi
 
 (Important: Multiple entries for the same NPC will cause the mod to crash, so there can only be one entry for each NPC, across all content packs.)
 
+## Template
+The following is a template for NPC data added via Content Patcher. For an example, see the [example mod](https://github.com/cl4r3/Halloween-Mod-Jam-2023/blob/main/%5BTaT%5D%20Pelican%20Town/%5BCP%5D%20TaT%20Pelican%20Town/Data/NPCData.json).
+```
+"Changes": [
+  {
+      "LogName": "Adding custom NPC data",
+      "Action": "EditData",
+      "Target": "Mods/TricksAndTreats.NPCs",
+      "Entries": {
+        "(NPC name)": {
+          "Roles": [ "candytaker", "trickster" ],
+          "LovedTreats": [ "salty", "hot", ],
+          "NeutralTreats": [ "TaT.specific-salty-treat" ],
+          "HatedTreats": [ "candy" ],
+          "TreatsToGive": [ "TaT.candy-corn", "Maple Bar" ],
+          "PreferredTricks": [ "steal", "paint" ],
+        },
+    }
+]
+```
+
 ## Fields
 * `(NPC Name)`: A required field stating the in-game name of the NPC you're adding info for.
 * `Roles`: A required field that contains a list of different roles the NPC can take on during trick-or-treating.
@@ -29,24 +50,3 @@ When a trickster NPC plays the `maze` trick, the trick will use the default maze
 2. Add the map property `MazeStart` to define the tile where the player should spawn when warped to the maze. The value should be `<tile X>` `<tile Y>` `<facing direction>`, such as in [this example](https://github.com/cl4r3/Halloween-Mod-Jam-2023/blob/a889debe97810f7962cd40de72b961d3be70549a/%5BTaT%5D%20Pelican%20Town/%5BCP%5D%20TaT%20Pelican%20Town/Assets/DwarfMaze.tmx#L6).
 3. Add the map property MazeEnd to define the tile the player must reach to leave the maze. The value should be `<tile X>` `<tile Y>`, such as in [this example](https://github.com/cl4r3/Halloween-Mod-Jam-2023/blob/a889debe97810f7962cd40de72b961d3be70549a/%5BTaT%5D%20Pelican%20Town/%5BCP%5D%20TaT%20Pelican%20Town/Assets/DwarfMaze.tmx#L5).
 4. Add the map to the game with the name `Custom_TaT_Maze-{NPC name}`, such as `Custom_TaT_Maze-Krobus`.
-
-## Template
-The following is a template for NPC data added via Content Patcher. For an example, see the [example mod](https://github.com/cl4r3/Halloween-Mod-Jam-2023/blob/main/%5BTaT%5D%20Pelican%20Town/%5BCP%5D%20TaT%20Pelican%20Town/Data/NPCData.json).
-```
-"Changes": [
-  {
-      "LogName": "Adding custom NPC data",
-      "Action": "EditData",
-      "Target": "Mods/TricksAndTreats.NPCs",
-      "Entries": {
-        "(NPC name)": {
-          "Roles": [ "candytaker", "trickster" ],
-          "LovedTreats": [ "salty", "hot", ],
-          "NeutralTreats": [ "TaT.specific-salty-treat" ],
-          "HatedTreats": [ "candy" ],
-          "TreatsToGive": [ "TaT.candy-corn", "Maple Bar" ],
-          "PreferredTricks": [ "steal", "paint" ],
-        },
-    }
-]
-```
