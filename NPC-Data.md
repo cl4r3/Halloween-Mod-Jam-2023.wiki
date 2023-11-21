@@ -8,7 +8,7 @@ NPC Data can be added to the game by making a Content Patcher EditData action wi
   * A `candygiver` villager will hand out candy to the player if the player is wearing a full costume set.
   * A `candytaker` villager can receive Spirit's Eve treats from the player on Spirit's Eve.
   * A `trickster` villager will play a Spirit's Eve trick on the player if given a hated treat.
-  * An `observer` villager will not take part in trick-or-treating at all, but can still have special dialogue keys for the event. 
+  * An `observer` villager will not take part in trick-or-treating at all, but can still have special dialogue keys for the event.
 * `LovedTreats`: A required field with a list of Spirit's Eve treats that the NPC loves. The list can contain either vanilla or custom treat items, but they must be listed using the in-game names. The list can also contain flavors, meaning an NPC will love all items with that flavor. Any items in the list that are not found in TreatData as a treat's display name will be discard from the NPC's treat tastes.
 * `NeutralTreats`: A required field with a list of Spirit's Eve treats that the NPC is neutral towards.
 * `HatedTreats`: A required field with a list of Spirit's Eve treats that the NPC hates.
